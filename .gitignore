@@ -16,6 +16,10 @@ unreal/Content/GD/Lecturer/
 # Lecturer-only documents held back for later in the year
 lecturer/
 
+# Local authoring checks and Python caches (not distributed)
+tools/
+__pycache__/
+
 # IDE and solution files (regenerated from the .uproject)
 unreal/.vs/
 unreal/.vscode/

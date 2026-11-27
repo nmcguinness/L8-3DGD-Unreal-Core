@@ -34,7 +34,6 @@ This material has no assessment of its own. It supports the group games built in
 | `notes/LevelDesign/` | Level design, interaction, lighting and puzzle notes |
 | `labs/LevelDesign/` | Lighting and playtesting labs |
 | `unreal/` | The demo project, `UnrealCore.uproject` |
-| `tools/` | Text and Markdown checks used by the repository's commit hooks |
 
 Inside the demo project, `Content/GD/NotesNN/` holds each notes document's in-class demo in `Demo/` and the finished lab in `LabNN/`. Assets used by more than one lab are in `Content/GD/Shared/`. Inside each folder, assets are sorted into `Blueprints/`, `Components/`, `Interfaces/`, `Data/`, `Input/`, `Levels/` and `Extension/`, each created only when needed. Use the same subfolders in your own `Content/Student/LabNN/` folder, with your levels in `Maps/`.
 
