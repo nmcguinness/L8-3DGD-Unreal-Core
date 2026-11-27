@@ -4,7 +4,25 @@ A six-block set of notes on **Blueprint fundamentals and design patterns**, and 
 
 <!-- Placeholders to resolve: SEMESTER, CLASS_TIMES -->
 
-## 1. Learning Outcomes [TODO]
+## 1. Learning Outcomes
+
+On completing these blocks, you will be able to:
+
+### Blueprints
+
+1. Build actors from components, expose the values a designer should tune on each placed instance, and drive motion with events and Timelines instead of Tick.
+2. Place each piece of logic in the gameplay framework class whose role and lifetime fit it, and set up Enhanced Input with actions, mapping contexts, modifiers and triggers.
+3. Connect Blueprints through interfaces and event dispatchers instead of casts, and show the removed dependency in the Reference Viewer.
+4. Compose features from Actor Components and define content as Data Assets, structs and enums, so that adding an item needs no graph edits.
+5. Model game state with an enum and a single transition function, and update the HUD from events rather than property bindings.
+6. Spawn actors from data, pool actors that are created and destroyed often, and use profiling evidence and team conventions to plan a refactor.
+7. Diagnose Blueprint faults with breakpoints, watched values and trace drawing, working from a stated hypothesis.
+
+### Level Design
+
+8. Plan interior spaces greybox-first, with readable zones, sightlines and a lighting hierarchy.
+9. Design investigation and puzzles as chains of observation, inference, action and feedback, modelled as state machines.
+10. Light interior and exterior scenes with Lumen and post-processing, and keep their lighting cost within a frame budget.
 
 ## 2. Repo Structure
 
