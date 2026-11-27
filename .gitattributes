@@ -1,0 +1,5 @@
+* text=auto eol=lf
+
+# Unreal binary assets
+*.uasset binary
+*.umap binary
