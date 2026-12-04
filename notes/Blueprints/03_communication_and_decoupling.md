@@ -87,7 +87,7 @@ A **cast** tests whether an object is of a given class and, if so, gives you a r
 flowchart LR
     accTitle: Hard references pulled in by the Week 2 player character
     accDescr: The Week 2 BP_PlayerCharacter references the four input assets and, through its Cast To BP_Door node, BP_Door. BP_Door in turn references the engine Cube mesh. All of these load whenever the player character loads.
-    P[W2 BP_PlayerCharacter] --> I[IA_Move, IA_Look, IA_Interact, IMC_Default]
+    P[W2 BP_PlayerCharacter] --> I[IA_Move, IA_Look,<br>IA_Interact, IMC_Default]
     P -->|Cast To BP_Door| D[W2 BP_Door]
     D --> C[Engine Cube mesh]
 ```
@@ -144,7 +144,7 @@ flowchart LR
     A -->|calls| H[Door HandleSwitchToggled]
     B -->|calls| H
     H --> Q[AreAllSwitchesOn]
-    Q --> T[Play or Reverse DoorTimeline]
+    Q --> T[Play or Reverse<br>DoorTimeline]
 ```
 
 This is the **Observer** pattern. The switch (the subject) knows nothing about doors; it only announces. The door (the observer) knows about switches, because it chose to listen. Add a light that turns on with the switch, and only the light changes.

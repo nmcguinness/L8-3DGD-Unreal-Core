@@ -55,7 +55,7 @@ flowchart LR
     A[Level starts] --> M[Your design]
     B[Player enters trigger] --> M
     C[Player leaves trigger] --> M
-    M --> D[Hinge yaw between 0 and OpenAngle]
+    M --> D[Hinge yaw between 0 and<br>OpenAngle]
 ```
 
 Your plan is complete when it answers three questions:

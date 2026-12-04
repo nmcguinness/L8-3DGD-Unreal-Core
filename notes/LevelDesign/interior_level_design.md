@@ -250,7 +250,14 @@ The following diagram represents the layered dependency structure of an interior
 flowchart TD
     accTitle: Layered dependency structure of an interior scene
     accDescr: Eight layers in order, each depending on the one before: Layer 0 architectural shell, Layer 1 structural features, Layer 2 zone-defining furniture, Layer 3 hero props, Layer 4 secondary props, Layer 5 tertiary props, Layer 6 lighting practicals, and Layer 7 particles and VFX.
-    L0["Layer 0: Architectural Shell (i.e. Walls, Floors, Ceilings - defines volume, occlusion, Lumen boundaries)"]: L1["Layer 1: Structural Features (i.e. Doorframes, Windows, Columns, Stairs - establishes sightlines and zone thresholds)"]: L2["Layer 2: Zone-Defining Furniture (i.e. Counters, Tables, Shelving, Beds - defines zone identity and navigation channels)"]: L3["Layer 3: Hero Props (i.e. Interactables, Evidence, Quest Objects - 1-2 per zone, high value contrast, clear silhouette)"]: L4["Layer 4: Secondary Props (i.e. Furniture context, Equipment, Containers - mid-range values, subordinate to heroes)"]: L5["Layer 5: Tertiary Props (i.e. Surface detail, Clutter, Personal items - same value range as surface, never silhouette)"]: L6["Layer 6: Lighting Practicals (i.e. Lamps, Screens, Candles, Windows - every engine light requires a motivated source)"]: L7["Layer 7: Particles and VFX (i.e. Dust, Steam, Fire, Light shafts - enhancement only, applied last)"]
+    L0["Layer 0:<br>Architectural Shell<br>(i.e. Walls, Floors,<br>Ceilings - defines<br>volume, occlusion, Lumen<br>boundaries)"]
+    L1["Layer 1:<br>Structural Features<br>(i.e. Doorframes,<br>Windows, Columns, Stairs<br>- establishes sightlines<br>and zone thresholds)"]
+    L2["Layer 2:<br>Zone-Defining Furniture<br>(i.e. Counters, Tables,<br>Shelving, Beds - defines<br>zone identity and<br>navigation channels)"]
+    L3["Layer 3:<br>Hero Props (i.e.<br>Interactables, Evidence,<br>Quest Objects - 1-2 per<br>zone, high value<br>contrast, clear<br>silhouette)"]
+    L4["Layer 4:<br>Secondary Props (i.e.<br>Furniture context,<br>Equipment, Containers -<br>mid-range values,<br>subordinate to heroes)"]
+    L5["Layer 5:<br>Tertiary Props (i.e.<br>Surface detail, Clutter,<br>Personal items - same<br>value range as surface,<br>never silhouette)"]
+    L6["Layer 6:<br>Lighting Practicals<br>(i.e. Lamps, Screens,<br>Candles, Windows - every<br>engine light requires a<br>motivated source)"]
+    L7["Layer 7:<br>Particles and VFX (i.e.<br>Dust, Steam, Fire, Light<br>shafts - enhancement<br>only, applied last)"]
 
     L0 --> L1 --> L2 --> L3 --> L4 --> L5 --> L6 --> L7
 

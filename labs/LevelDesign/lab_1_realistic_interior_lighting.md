@@ -82,11 +82,11 @@ flowchart TD
     accTitle: Lighting workflow followed in this lab
     accDescr: Seven stages in order: configure the project, build the sky lighting stack, lock exposure in post process, refine realism through shadows and lens response, add atmosphere and depth, final tuning and balancing, and an optional day-to-night mood pass.
     A[Configure project] --> B[Build sky lighting stack]
-    B --> C[Lock exposure in post process]
-    C --> D[Refine realism through shadows and lens response]
+    B --> C[Lock exposure in post<br>process]
+    C --> D[Refine realism through<br>shadows and lens<br>response]
     D --> E[Add atmosphere and depth]
-    E --> F[Final tuning and balancing]
-    F --> G[Optional day-to-night mood pass]
+    E --> F[Final tuning and<br>balancing]
+    F --> G[Optional day-to-night<br>mood pass]
 ```
 </div>
 

@@ -88,7 +88,7 @@ Other actors find a component by its class:
 flowchart LR
     accTitle: The door finds the interactor's inventory by class
     accDescr: The door's Interact event receives the Interactor pawn. Get Component by Class with BPC_Inventory returns the inventory or nothing. If Is Valid passes, the door calls HasItem with its RequiredItem. The door never names the player's class.
-    I[Interactor pawn] --> G[Get Component by Class - BPC_Inventory]
+    I[Interactor pawn] --> G[Get Component by Class -<br>BPC_Inventory]
     G --> V{Is Valid}
     V -->|yes| H[HasItem RequiredItem]
     V -->|no| X[Do nothing]
@@ -113,7 +113,7 @@ flowchart LR
     accTitle: Why AddItem writes a whole stack back into the array
     accDescr: Get a copy from Items at the stack's index gives a separate S_ItemStack. Reading its Count and adding to it does not change the array. AddItem instead makes a new S_ItemStack with the new count and writes it back with Set Array Elem at the same index.
     A[Items array] -->|Get a copy| C[Copy of stack]
-    C -->|Break: Count| N[Count + added, clamped to MaxStack]
+    C -->|Break: Count| N[Count + added, clamped<br>to MaxStack]
     N --> M[Make S_ItemStack]
     M -->|Set Array Elem at index| A
 ```

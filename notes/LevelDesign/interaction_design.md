@@ -93,10 +93,10 @@ When students skip the inference step, the clue becomes a lookup. When they skip
 flowchart TD
     accTitle: Clue flow loop
     accDescr: Observation leads to inference, inference to action, action to feedback, and feedback to progress. Progress loops back to observation, so clue solving is a repeated cycle rather than a single interaction.
-    OBS["Observation: The player spots a meaningful detail"] --> INF["Inference: The player works out what it implies"]
-    INF --> ACT["Action: The player examines, collects, or modifies"]
-    ACT --> FB["Feedback: The world confirms the interpretation"]
-    FB --> PROG["Progress: A new clue, state change, or unlock"]
+    OBS["Observation:<br>The player spots a<br>meaningful detail"] --> INF["Inference:<br>The player works out<br>what it implies"]
+    INF --> ACT["Action:<br>The player examines,<br>collects, or modifies"]
+    ACT --> FB["Feedback:<br>The world confirms the<br>interpretation"]
+    FB --> PROG["Progress:<br>A new clue, state<br>change, or unlock"]
     PROG--> OBS
 
      style OBS fill:#8A2D2D,color:#ffffff,stroke:#A84444

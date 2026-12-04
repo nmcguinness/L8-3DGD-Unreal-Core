@@ -169,7 +169,7 @@ An **impure node** has execution pins. It runs once when execution reaches it, a
 flowchart LR
     accTitle: Execution and data flow in the door's update chain
     accDescr: The Timeline Update execution pin runs Set Relative Rotation. To get its New Rotation value, Set Relative Rotation pulls from Make Rotator, which pulls from Lerp, which pulls from the Timeline Alpha and the OpenAngle variable.
-    U[DoorTimeline Update] -->|execution| S[Set Relative Rotation on Hinge]
+    U[DoorTimeline Update] -->|execution| S[Set Relative Rotation on<br>Hinge]
     A[DoorTimeline Alpha] -->|data| L[Lerp 0 to OpenAngle]
     O[OpenAngle] -->|data| L
     L -->|data| R[Make Rotator Yaw]

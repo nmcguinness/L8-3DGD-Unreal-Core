@@ -86,7 +86,7 @@ The inspection flow should work like this:
 flowchart TD
     accTitle: Inspection system flow
     accDescr: The player interacts with an item and the base item checks its bIsInspectable flag. BP_InspectItem is spawned and given the mesh name and description. Player input is disabled and the inspection widget is created. The player rotates, zooms and inspects the object, then presses E to exit, which removes the widget, destroys the inspect actor and restores player input.
-    A["Player interacts with item"] --> B["Base item checks bIsInspectable flag"]: B --> C["Spawn BP_InspectItem"]: C --> D["Pass mesh name and description"]: D --> E["Disable player input"]: E --> F["Create inspection widget"]: F --> G["Rotate zoom and inspect object"]: G --> H["Press E to exit"]: H --> I["Remove widget destroy inspect actor restore player input"]
+    A["Player interacts with<br>item"] --> B["Base item checks<br>bIsInspectable flag"]: B --> C["Spawn BP_InspectItem"]: C --> D["Pass mesh name and<br>description"]: D --> E["Disable player input"]: E --> F["Create inspection widget"]: F --> G["Rotate zoom and inspect<br>object"]: G --> H["Press E to exit"]: H --> I["Remove widget destroy<br>inspect actor restore<br>player input"]
 ```
 </div>
 

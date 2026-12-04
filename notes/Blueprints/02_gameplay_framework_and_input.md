@@ -86,7 +86,7 @@ Lifetime is the deciding column. A key carried from level 1 to level 2 cannot li
 flowchart TD
     accTitle: Creation order of the gameplay framework when a level starts
     accDescr: The Game Instance exists before any level. When a level loads, its Game Mode is created and spawns the Game State. When a player joins, the Game Mode spawns a Player Controller and a Player State for them, then spawns the Default Pawn Class and the Player Controller possesses it.
-    GI[Game Instance - whole game] --> W[Level loads]
+    GI[Game Instance - whole<br>game] --> W[Level loads]
     W --> GM[Game Mode]
     GM --> GS[Game State]
     GM --> PC[Player Controller]
@@ -147,7 +147,7 @@ flowchart LR
     K[S pressed - X is 1] --> SW[Swizzle YXZ - Y is 1]
     SW --> N[Negate - Y is -1]
     N --> A[IA_Move receives 0, -1]
-    A --> M[Add Movement Input backward]
+    A --> M[Add Movement Input<br>backward]
 ```
 
 With no trigger on a mapping, the action fires while the key is held. Triggers such as `Hold`, `Tap`, `Pressed` and `Released` change that, for example "fire only after the key is held for half a second".
@@ -181,8 +181,8 @@ A **line trace** tests a straight line from `Start` to `End` against the physics
 flowchart LR
     accTitle: The Lab 2 interaction trace
     accDescr: The camera's world location is the start. The end is the start plus the camera's forward vector multiplied by InteractRange. Line Trace By Channel on Visibility returns a Hit Result. Break Hit Result gives Hit Actor, which is cast to BP_Door, and ToggleDoor is called.
-    C[Camera world location] --> T[Line Trace By Channel - Visibility]
-    F[Camera forward times InteractRange] --> E[End = start + offset]
+    C[Camera world location] --> T[Line Trace By Channel -<br>Visibility]
+    F[Camera forward times<br>InteractRange] --> E[End = start + offset]
     C --> E
     E --> T
     T -->|Out Hit| B[Break Hit Result]
@@ -234,12 +234,12 @@ The demo adds sprint to the Lab 2 character as a second input layer, then draws 
 flowchart LR
     accTitle: BP_DemoCharacter BeginPlay and sprint handling
     accDescr: BeginPlay sets Max Walk Speed to WalkSpeed, casts the controller to PlayerController, and adds IMC_Default at priority 0 and IMC_Sprint at priority 1. IA_Sprint Started sets Max Walk Speed to SprintSpeed. IA_Sprint Completed sets it back to WalkSpeed.
-    BP[Event BeginPlay] --> W1[Set Max Walk Speed to WalkSpeed]
+    BP[Event BeginPlay] --> W1[Set Max Walk Speed to<br>WalkSpeed]
     W1 --> PC[Cast To PlayerController]
-    PC --> A0[Add Mapping Context IMC_Default priority 0]
-    A0 --> A1[Add Mapping Context IMC_Sprint priority 1]
-    S[IA_Sprint Started] --> SS[Set Max Walk Speed to SprintSpeed]
-    C[IA_Sprint Completed] --> SW[Set Max Walk Speed to WalkSpeed]
+    PC --> A0[Add Mapping Context<br>IMC_Default priority 0]
+    A0 --> A1[Add Mapping Context<br>IMC_Sprint priority 1]
+    S[IA_Sprint Started] --> SS[Set Max Walk Speed to<br>SprintSpeed]
+    C[IA_Sprint Completed] --> SW[Set Max Walk Speed to<br>WalkSpeed]
 ```
 
 5. Add the `IA_Sprint` event. From `Started`, set `Max Walk Speed` to `SprintSpeed`; from `Completed`, set it back to `WalkSpeed`.
