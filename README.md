@@ -59,8 +59,8 @@ Documents are published week by week, so links to later weeks resolve once each 
 | 2 | Gameplay Framework and Input | [02_gameplay_framework_and_input](notes/Blueprints/02_gameplay_framework_and_input.md) | [lab_2_player_and_interaction_trace](labs/Blueprints/lab_2_player_and_interaction_trace.md) |
 | 3 | Communication and Decoupling | [03_communication_and_decoupling](notes/Blueprints/03_communication_and_decoupling.md) | [lab_3_interface_and_dispatcher_puzzle](labs/Blueprints/lab_3_interface_and_dispatcher_puzzle.md) |
 | 4 | Composition and Data | [04_composition_and_data](notes/Blueprints/04_composition_and_data.md) | [lab_4_inventory_component_and_items](labs/Blueprints/lab_4_inventory_component_and_items.md) |
-| 5 | State and UI | [05_state_and_ui](notes/Blueprints/05_state_and_ui.md) | [lab_5_game_loop_and_hud](labs/Blueprints/lab_5_game_loop_and_hud.md) |
-| 6 | Production Architecture | [06_production_architecture](notes/Blueprints/06_production_architecture.md) | [lab_6_pooling_and_refactor_clinic](labs/Blueprints/lab_6_pooling_and_refactor_clinic.md) |
+| 5 | State and UI (WIP - Adding 14/12/26) | [05_state_and_ui](notes/Blueprints/05_state_and_ui.md) | [lab_5_game_loop_and_hud](labs/Blueprints/lab_5_game_loop_and_hud.md) |
+| 6 | Production Architecture (WIP - Adding 14/12/26) | [06_production_architecture](notes/Blueprints/06_production_architecture.md) | [lab_6_pooling_and_refactor_clinic](labs/Blueprints/lab_6_pooling_and_refactor_clinic.md) |
 
 ---
 
